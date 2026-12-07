@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -7,67 +8,59 @@
 
 <style>
 body {
-background-color: #fdf3ef;
-text-align: center;
+    background-color: #fdf3ef;
+    text-align: center;
 }
 
 .container {
-display: flex;
-gap: 20px;
+    display: flex;
+    gap: 20px;
 }
 
 aside {
-width: 150px;
-background-color: #ead8d2;
-padding: 10px;
+    width: 150px;
+    background-color: #ead8d2;
+    padding: 10px;
 }
 
 main {
-flex: 1;
-background-color: white;
-padding: 30px;
+    flex: 1;
+    background-color: white;
+    padding: 30px;
 }
 
 header, nav, footer {
-background-color: #ead8d2;
-padding: 20px;
-text-align: center;
+    background-color: #ead8d2;
+    padding: 20px;
+    text-align: center;
 }
 
 h1 {
-color: #9b7168;
+    color: #9b7168;
 }
 
 button {
-background-color: #b9827e;
-color: white;
-padding: 10px;
-border: none;
-}
-
-/* 향수 사진 크기 */
-.product-image {
-width: 100%;
-max-width: 400px;
-border-radius: 10px;
-margin: 10px;
+    background-color: #b9827e;
+    color: white;
+    padding: 10px;
+    border: none;
 }
 
 /* 향수 사진 배치 */
 .product-list {
-display: flex;
-justify-content: center;
-flex-wrap: wrap;
-gap: 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
 .product-item {
-width: 180px;
+    width: 180px;
 }
 
 .product-item img {
-width: 100%;
-border-radius: 10px;
+    width: 100%;
+    border-radius: 10px;
 }
 </style>
 </head>
@@ -75,81 +68,78 @@ border-radius: 10px;
 <body>
 
 <header>
-<h1>BLOOM PERFUME</h1>
+    <h1>BLOOM PERFUME</h1>
 </header>
 
 <nav>
-브랜드 소개 | 상품 정보
+    브랜드 소개 | 상품 정보
 </nav>
 
 <div class="container">
 
 <aside>
-<h3>브랜드 특징</h3>
-<p>은은한 향기</p>
-<p>세련된 디자인</p>
-<p>선물용 향수</p>
+    <h3>브랜드 특징</h3>
+    <p>은은한 향기</p>
+    <p>세련된 디자인</p>
+    <p>선물용 향수</p>
 </aside>
 
 <main>
-<h1>나만의 향기로 완성하는 하루</h1>
 
-<p>당신의 하루에 특별한 향기를 더하다.</p>
+    <h1>나만의 향기로 완성하는 하루</h1>
 
-<!-- 향수 전체 사진 -->
-<img src="bloomperfume1_product.jpg.gif"
-alt="블룸 향수 전체 이미지"
-class="product-image">
+    <p>당신의 하루에 특별한 향기를 더하다.</p>
 
-<h2>상품 상세정보</h2>
-<p>상품명: BLOOM 시그니처 퍼퓸</p>
-<p>가격: 49,000원</p>
-<p>용량: 50mL</p>
-<p>향 종류: 플로럴, 프루티, 머스크</p>
+    <h2>상품 상세정보</h2>
+    <p>상품명: BLOOM 시그니처 퍼퓸</p>
+    <p>가격: 49,000원</p>
+    <p>용량: 50mL</p>
+    <p>향 종류: 플로럴, 프루티, 머스크</p>
 
-<h2>향수 종류</h2>
+    <h2>향수 종류</h2>
 
-<div class="product-list">
+    <div class="product-list">
 
-<div class="product-item">
-<img src="bloomperfume2_product.jpg.webp"
-alt="프루티 향수">
-<p>FRUITY</p>
-</div>
+        <div class="product-item">
+            <img src="bloomperfume2_product.jpg.webp" alt="프루티 향수">
+            <h3>FRUITY</h3>
+            <p>상큼하고 달콤한 과일 향</p>
+        </div>
 
-<div class="product-item">
-<img src="bloomperfume3_product.jpg.webp"
-alt="머스크 향수">
-<p>MUSK</p>
-</div>
+        <div class="product-item">
+            <img src="bloomperfume3_product.jpg.webp" alt="머스크 향수">
+            <h3>MUSK</h3>
+            <p>부드럽고 은은한 머스크 향</p>
+        </div>
 
-<div class="product-item">
-<img src="bloomperfume4_product.jpg.webp"
-alt="플로럴 향수">
-<p>FLORAL</p>
-</div>
+        <div class="product-item">
+            <img src="bloomperfume4_product.jpg.webp" alt="플로럴 향수">
+            <h3>FLORAL</h3>
+            <p>향긋하고 우아한 꽃 향기</p>
+        </div>
 
-</div>
+    </div>
 
-<button onclick="alert('감사합니다!')">
-자세히 보기
-</button>
+    <br>
+
+    <button onclick="alert('감사합니다!')">
+        자세히 보기
+    </button>
 
 </main>
 
 <aside>
-<h3>향수 정보</h3>
-<p>은은하고 매력적인 향</p>
-<p>50mL 용량</p>
-<p>특별한 선물</p>
+    <h3>향수 정보</h3>
+    <p>은은하고 매력적인 향</p>
+    <p>50mL 용량</p>
+    <p>특별한 선물</p>
 </aside>
 
 </div>
 
 <footer>
-BLOOM PERFUME | 회사소개
+    BLOOM PERFUME | 회사소개
 </footer>
 
 </body>
 </html>
-
