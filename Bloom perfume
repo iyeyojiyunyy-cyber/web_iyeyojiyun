@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>BLOOM PERFUME</title>
+
+<style>
+body {
+background-color: #fdf3ef;
+text-align: center;
+}
+
+.container {
+display: flex;
+gap: 20px;
+}
+
+aside {
+width: 150px;
+background-color: #ead8d2;
+padding: 10px;
+}
+
+main {
+flex: 1;
+background-color: white;
+padding: 30px;
+}
+
+header, nav, footer {
+background-color: #ead8d2;
+padding: 20px;
+text-align: center;
+}
+
+h1 {
+color: #9b7168;
+}
+
+button {
+background-color: #b9827e;
+color: white;
+padding: 10px;
+border: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>BLOOM PERFUME</h1>
+</header>
+
+<nav>
+브랜드 소개 | 상품 정보
+</nav>
+
+<div class="container">
+
+<aside>
+<h3>브랜드 특징</h3>
+<p>은은한 향기</p>
+<p>세련된 디자인</p>
+<p>선물용 향수</p>
+</aside>
+
+<main>
+<h1>나만의 향기로 완성하는 하루</h1>
+
+<img src="product.jpg" alt="향수 이미지" width="200">
+
+<p>당신의 하루에 특별한 향기를 더하다.</p>
+
+<h2>상품 상세정보</h2>
+<p>상품명: BLOOM 시그니처 퍼퓸</p>
+<p>가격: 49,000원</p>
+<p>용량: 50mL</p>
+<p>향 종류: 플로럴, 프루티, 머스크</p>
+
+<button onclick="alert('감사합니다!')">
+자세히 보기
+</button>
+</main>
+
+<aside>
+<h3>향수 정보</h3>
+<p>은은하고 매력적인 향</p>
+<p>50mL 용량</p>
+<p>특별한 선물</p>
+</aside>
+
+</div>
+
+<footer>
+BLOOM PERFUME | 회사소개
+</footer>
+
+</body>
+</html>
